@@ -32,7 +32,7 @@ Send email to [leonsbox&#64;gmail.com](mailto:leonsbox&#64;gmail.com) with your 
 
 Yes!  Current subscribers can upgrade by [requesting a quote](mailto:leonsbox&#64;gmail.com).  **Please note that you are an existing Pro subscriber.**  We will add a one-time discount on your first invoice to reflect any remaining Pro subscription credit.  If you purchased Gor Pro 6 months ago for $950, you'll get a $475 discount.
 
-### Can I distribute Пщк Pro or Enterprise to my customers?
+### Can I distribute Gor Pro or Enterprise to my customers?
 
 This is a common requirement for "on-site installs" or "appliances" sold to large corporations.
 
