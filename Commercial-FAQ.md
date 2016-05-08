@@ -18,7 +18,7 @@ Every organization running Gor Pro on its own servers must have a license.  Ther
 
 Every organization running Gor Enterprise on its own servers must have a license.  The price is based on the number of Gor Pro or Gor Enterprise processes.  You can use Gor Enterprise with any number of apps and processes and machines as long as their total gor instance count is <= the licensed amount. Development environments are free and unlimited.
 
-If you wish to expand your Gor Enterprise instance count beyond your current license, email [leonsbox&#64;gmail.com](mailto:leonsbox&#64;gmail.com) so we can update your account and let you know how we will bill you.
+If you wish to expand your Gor Enterprise instance count beyond your current license, email [support&#64;gortool.com](mailto:support&#64;gortool.com) so we can update your account and let you know how we will bill you.
 
 ### What happens if my subscription lapses?
 
@@ -26,17 +26,17 @@ You must have an active subscription to run Gor Pro or Enterprise.  After a one 
 
 ### How do I buy Gor Enterprise?
 
-Send email to [leonsbox&#64;gmail.com](mailto:leonsbox&#64;gmail.com) with your info.  A PDF quote will be emailed to you with the price.  Reply to that email with your purchase order or just "Sounds good" and we will send an invoice which can be paid with a credit card, ACH bank transfer or a paper check.
+Send email to [support&#64;gortool.com](mailto:support&#64;gortool.com) with your info.  A PDF quote will be emailed to you with the price.  Reply to that email with your purchase order or just "Sounds good" and we will send an invoice which can be paid with a credit card, ACH bank transfer or a paper check.
 
 ### Can I upgrade from Gor Pro?
 
-Yes!  Current subscribers can upgrade by [requesting a quote](mailto:leonsbox&#64;gmail.com).  **Please note that you are an existing Pro subscriber.**  We will add a one-time discount on your first invoice to reflect any remaining Pro subscription credit.  If you purchased Gor Pro 6 months ago for $950, you'll get a $475 discount.
+Yes!  Current subscribers can upgrade by [requesting a quote](mailto:support&#64;gortool.com).  **Please note that you are an existing Pro subscriber.**  We will add a one-time discount on your first invoice to reflect any remaining Pro subscription credit.  If you purchased Gor Pro 6 months ago for $950, you'll get a $475 discount.
 
 ### Can I distribute Gor Pro or Enterprise to my customers?
 
 This is a common requirement for "on-site installs" or "appliances" sold to large corporations.
 
-The standard license is appropriate for SaaS usage as it does not allow distribution.  Gor Pro and Enterprise have an Appliance license option which **does** allow you to distribute them.  The Appliance license is $9,500/yr for Pro and $19,500/yr for Enterprise.  It allows you to distribute the Pro or Enterprise binaries as part of your application and each of your customers to run Gor Pro or Enterprise. Email [leonsbox&#64;gmail.com](mailto:leonsbox&#64;gmail.com) to purchase.
+The standard license is appropriate for SaaS usage as it does not allow distribution.  Gor Pro and Enterprise have an Appliance license option which **does** allow you to distribute them.  The Appliance license is $9,500/yr for Pro and $19,500/yr for Enterprise.  It allows you to distribute the Pro or Enterprise binaries as part of your application and each of your customers to run Gor Pro or Enterprise. Email [support&#64;gortool.com](mailto:support&#64;gortool.com) to purchase.
 
 ### Can you transfer a license?
 
@@ -51,7 +51,7 @@ Your purchase gets you a unique access URL for downloading the Pro and/or Enterp
 
 ### Can I get a refund?
 
-Yes, up to two weeks after purchase.  Let us know the reason and maybe we can help but either way it's not a problem.  Email [leonsbox&#64;gmail.com](mailto:leonsbox&#64;gmail.com).
+Yes, up to two weeks after purchase.  Let us know the reason and maybe we can help but either way it's not a problem.  Email [support&#64;gortool.com](mailto:support&#64;gortool.com).
 
 ### How do I update my credit card info?
 
