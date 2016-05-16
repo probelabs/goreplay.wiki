@@ -23,11 +23,22 @@ Make a few requests by opening `http://localhost:8000` in your browser, or just 
 
 ## Replaying
 
-Now its time to replay your original traffic to another environment. Lets start same file web server but on different port: `python -m SimpleHTTPServer 8001`. 
+Now it's time to replay your original traffic to another environment. Let's start same file web server but on a different port: `python -m SimpleHTTPServer 8001`. 
 
+Instead of `--output-dummy` we will use `--output-http` and provide URL of second server: `sudo ./gor --input-raw :8000 --output-http="http://localhost:8001"`
 
+Make few requests to first server. You should see them replicated to the second one, voila! 
 
-Watch an overview:
+## Saving requests to file and replaying them later
+Sometimes it's not possible to replay requests in real time; Gor allows you save requests to the file and replay them later. 
+
+First use `--output-file` to save them: `sudo ./gor --input-raw :8000 --output-file=requests.gor`. This will create new file and continiously write all captured requests to it. 
+
+Let's re-run Gor, and run again but now it will replay requests from file: `./gor --input-file requests.gor --output-http="http://localhost:8001"`. You should see all the recorded requests coming to the second server, and they will be replayed in the same order and with exactly same timing as they were recorded.
+
+Next: [[The Basics]]
+
+## Watch an overview:
 
 
 [![Foo](http://img.youtube.com/vi/CxuKZcMKaW4/0.jpg)](https://www.youtube.com/watch?v=CxuKZcMKaW4)
