@@ -6,7 +6,7 @@ Download the latest Gor binary from https://github.com/buger/gor/releases (we pr
 
 Once the archive is downloaded and uncompressed, you run Gor from the current directory, or you may want to copy binary to your PATH (for Linux and Mac OS it can be `/usr/local/bin`).
 
-## Show incoming traffic
+## Capturing web traffic
 Now run this command in terminal: `sudo ./gor --input-raw :8000 --output-dummy=""`
 
 This command says to listen for all network activity happening on port 8000 and log it to stdout.
@@ -18,5 +18,16 @@ If you are familiar with `tcpdump`, we going to implement similar functionality.
 
 Make a few requests by opening `http://localhost:8000` in your browser, or just by calling curl in terminal `curl http://localhost:8000`. You should see that `Gor` outputs all the HTTP requests and responses right to terminal window where it is running. 
 
-### Does it affect running web service?
-Gor is not a proxy, you do not need to put 3-rd party tool to your critical path. Instead Gor just silently analyzes the traffic of your application, and do not affect it anyhow.
+
+**Gor is not a proxy;** you do not need to put 3-rd party tool to your critical path. Instead Gor just silently analyzes the traffic of your application and do not affect it anyhow.
+
+## Replaying
+
+Now its time to replay your original traffic to another environment. Lets start same file web server but on different port: `python -m SimpleHTTPServer 8001`. 
+
+
+
+Watch an overview:
+
+
+[![Foo](http://img.youtube.com/vi/CxuKZcMKaW4/0.jpg)](https://www.youtube.com/watch?v=CxuKZcMKaW4)
