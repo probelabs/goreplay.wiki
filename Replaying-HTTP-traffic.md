@@ -23,6 +23,17 @@ By default http timeout for both request and response is 5 seconds. You can over
 gor --input-tcp replay.local:28020 --output-http http://staging.com --output-http-timeout 30s
 ```
 
+### Basic Auth
+
+If your development or staging environment is protected by Basic Authentication then those credentials can be injected in during the replay:
+
+```
+gor --input-raw :80 --output-http "http://user:pass@staging.com"
+```
+
+Note: This will overwrite any Authorization headers in the original request.
+
+
 ### Multiple domains support
 
 If you app accepts traffic from multiple domains, and you want to keep original headers, there is specific `--http-original-host` with tells Gor do not touch Host header at all.
