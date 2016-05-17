@@ -1,5 +1,3 @@
-## FAQ
-
 ### What OS are supported?
 Gor will run everywhere where [libpcap](http://www.tcpdump.org/) works, and it works on most of the platforms. However, currently, we test it on Linux and Mac. See more about [[Compilation]].
 
