@@ -6,8 +6,8 @@ You can [rate limit](Rate limiting), [filter](Request filtering), [rewrite](Requ
 ### Available input and output plugins
 
 Available inputs:
-   * `--input-raw` - used to capture HTTP traffic, you should specify IP address or interface and application port. More about [[Capturing traffic]].
-   * `--input-file` - accepts file which previously was recorded using `--output-file`. More about [[Saving and Replaying from files]]
+   * `--input-raw` - used to capture HTTP traffic, you should specify IP address or interface and application port. More about [[Capturing and replaying traffic]].
+   * `--input-file` - accepts file which previously was recorded using `--output-file`. More about [[Saving and Replaying from file]]
    * `--input-tcp` - used by Gor aggregation instance if you decided forward traffic from multiple forwarder Gor instances to it. Read about using [[Aggregator-forwarder setup]].
 
 Available outputs:
