@@ -12,7 +12,7 @@ Now run this command in terminal: `sudo ./gor --input-raw :8000 --output-dummy="
 This command says to listen for all network activity happening on port 8000 and log it to stdout.
 If you are familiar with `tcpdump`, we going to implement similar functionality. 
 
-> You may notice that it will ask for the password: to analyze network Gor need permissions which available only to root users.
+> You may notice that it is use `sudo` ask for the password: to analyze network Gor need permissions which available only to root users.
 > However, it is possible to configure Gor [beign run for non-root users](Running as a non-root user).
 
 
