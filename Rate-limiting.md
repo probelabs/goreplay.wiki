@@ -1,6 +1,6 @@
 Rate limiting can be useful if you only want to forward parts of incoming traffic, for example, to not overload your test environment. There are two strategies: dropping random requests or dropping fractions of requests based on Header or URL param value. 
 
-#### Dropping random requests
+### Dropping random requests
 Every input and output support random rate limiting.
 There are two limiting algorithms: absolute or percentage based. 
 
@@ -23,7 +23,7 @@ gor --input-tcp :28020 --output-http "http://staging.com|10"
 gor --input-raw :80 --output-tcp "replay.local:28020|10%"
 ```
 
-#### Limiting based on Header or URL param value
+### Consistent limiting based on Header or URL param value
 If you have unique user id (like API key) stored in header or URL you can consistently forward specified percent of traffic only for the fraction of this users. 
 Basic formula looks like this: `FNV32-1A_hashing(value) % 100 >= chance`. Examples:
 ```
