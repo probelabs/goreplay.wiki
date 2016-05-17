@@ -29,3 +29,5 @@ gor --input-raw :80 --output-http "http://staging.server" \
     --http-allow-method GET \
     --http-allow-method OPTIONS
 ```
+
+You may also read about [[Request rewriting]], [[Rate limiting]] and [[Middleware]]
