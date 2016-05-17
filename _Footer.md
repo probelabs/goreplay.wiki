@@ -1,1 +1,1 @@
-[[Getting started]] | [[The Basics]] | [[Capturing-and-replaying-traffic]] | [[FAQ]] || [[Troubleshooting]]
+[[Getting started]] | [[The Basics]] | [[Capturing-and-replaying-traffic]] | [[FAQ]] | [[Troubleshooting]]
