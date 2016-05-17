@@ -32,4 +32,4 @@ gor --input-raw :80 --output-http "http://staging.server" \
 
 
 -----
-Next read about [[Request rewriting]], [[Rate limiting]] and [[Middleware]]
+You may also read about [[Request rewriting]], [[Rate limiting]] and [[Middleware]]
