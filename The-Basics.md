@@ -1,5 +1,7 @@
 ### Overview
-Gor architecture tries to follow UNIX philosophy: everything made of pipes, various inputs multiplexing data to outputs. You can (rate limit)[Rate limiting], (filter)[Request filtering], (rewrite)[Request rewriting] requests or even use your own (middleware)[Middleware] to implement custom logic. Also it is possible to replay requests at higher rate for (load testing)[Load testing].
+Gor architecture tries to follow UNIX philosophy: everything made of pipes, various inputs multiplexing data to outputs.
+
+You can [rate limit](Rate limiting), [filter](Request filtering), [rewrite](Request rewriting) requests or even use your own [middleware](Middleware) to implement custom logic. Also, it is possible to replay requests at the higher rate for [load testing](Load testing).
 
 ### Available input and output plugins
 
