@@ -20,4 +20,4 @@ gor --input-file "requests.gor|200%" --output-http "staging.com"
 
 
 ***
-You may also read about [[Capturing and replaying traffic]]
+You may also read about [[Capturing and replaying traffic]] and [[Rate limiting]]
