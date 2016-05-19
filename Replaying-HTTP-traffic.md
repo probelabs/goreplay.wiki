@@ -23,6 +23,9 @@ By default http timeout for both request and response is 5 seconds. You can over
 gor --input-tcp replay.local:28020 --output-http http://staging.com --output-http-timeout 30s
 ```
 
+### Response buffer
+By default, to reduce memory consumption, internal HTTP client will fetch max 200kb of the response body (used if you use middleware), by you can increase limit using `--output-http-response-buffer` option (accepts number of bytes).
+
 ### Basic Auth
 
 If your development or staging environment is protected by Basic Authentication then those credentials can be injected in during the replay:
