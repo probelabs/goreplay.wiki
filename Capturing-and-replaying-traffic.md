@@ -24,6 +24,9 @@ By default, it will send same traffic to all outputs, but you have options to eq
 gor --input-raw :80 --output-http "http://staging.com"  --output-http "http://dev.com" --split-output true
 ```
 
+### Tracking responses
+By default `input-raw` does not intercept responses, only requests. You can turn response tracking using `--input-raw-track-response` option. When enable you will be able to access response information in middleware and `output-file`.
+
 
 ### Traffic interception engine
 By default, Gor will use `libpcap` for intercepting traffic, it should work in most cases. If you have any troubles with it, you may try alternative engine: `raw_socket`.
@@ -31,8 +34,6 @@ By default, Gor will use `libpcap` for intercepting traffic, it should work in m
 ```
 sudo gor --input-raw :80 --input-raw-engine "raw_socket" --output-http "http://staging.com"
 ```
-
-
 
 You can read more about [[Replaying HTTP traffic]].
 
