@@ -7,7 +7,7 @@ Download the latest Gor binary from https://github.com/buger/gor/releases (we pr
 Once the archive is downloaded and uncompressed, you run Gor from the current directory, or you may want to copy binary to your PATH (for Linux and Mac OS it can be `/usr/local/bin`).
 
 ### Capturing web traffic
-Now run this command in terminal: `sudo ./gor --input-raw :8000 --output-dummy=""`
+Now run this command in terminal: `sudo ./gor --input-raw :8000 --output-stdout`
 
 This command says to listen for all network activity happening on port 8000 and log it to stdout.
 If you are familiar with `tcpdump`, we going to implement similar functionality. 
@@ -25,7 +25,7 @@ Make a few requests by opening `http://localhost:8000` in your browser, or just 
 
 Now it's time to replay your original traffic to another environment. Let's start same file web server but on a different port: `python -m SimpleHTTPServer 8001`. 
 
-Instead of `--output-dummy` we will use `--output-http` and provide URL of second server: `sudo ./gor --input-raw :8000 --output-http="http://localhost:8001"`
+Instead of `--output-stdout` we will use `--output-http` and provide URL of second server: `sudo ./gor --input-raw :8000 --output-http="http://localhost:8001"`
 
 Make few requests to first server. You should see them replicated to the second one, voila! 
 

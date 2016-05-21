@@ -14,4 +14,4 @@ Available outputs:
    * `--output-http` - replay HTTP traffic to given endpoint, accepts base url. Read [more about it](Replaying HTTP traffic)
    * `--output-file` - records incoming traffic to the file. More about [[Saving and Replaying from file]]
    * `--output-tcp` - forward incoming data to another Gor instance, used in conjunction with `--input-tcp`. Read more about [[Aggregator-forwarder setup]].
-   * `--output-dummy` - used for debugging, outputs all data to stdout. 
+   * `--output-stdout` - used for debugging, outputs all data to stdout.
