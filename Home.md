@@ -7,6 +7,7 @@ Read for more info:
 * [[Capturing and replaying traffic]]
 * [[Replaying HTTP traffic]]
 * [[Saving and Replaying from file]]
+* [Performance testing](https://github.com/buger/gor/wiki/Saving-and-Replaying-from-file#performance-testing)
 * [[Rate limiting]]
 * [[Request filtering]]
 * [[Request rewriting]]
