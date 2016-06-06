@@ -31,6 +31,8 @@ Currently, this functionality supported only by `input-file` and only when using
 gor --input-file "requests.gor|200%" --output-http "staging.com"
 ```
 
+Use `--stats --output-http-stats` to see latency stats.
+
 ### Looping files for replaying indefinitely
 You can loop the same set of files, so when the last one replays all the requests, it will not stop, and will start from first one again. Having the only small amount of requests you can do extensive performance testing.
 Pass `--input-file-loop` to make it work. 
