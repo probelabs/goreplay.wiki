@@ -1,5 +1,5 @@
 ### Dependencies
-To start working with Gor, you need to have a web server running on your machine and terminal to run commands. If you are just poking around, you can quickly start the server by calling `python -m SimpleHTTPServer 8000`, this will start simple file server of the current directory on port `8000`. 
+To start working with Gor, you need to have a web server running on your machine and terminal to run commands. If you are just poking around, you can quickly start the server by calling `gor file-server :8000`, this will start simple file server of the current directory on port `8000`. 
 
 ### Installing Gor
 Download the latest Gor binary from https://github.com/buger/gor/releases (we provide precompiled binaries for Linux x64 and Mac OS), or you can compile by yourself [[Compilation]].
@@ -23,7 +23,7 @@ Make a few requests by opening `http://localhost:8000` in your browser, or just 
 
 ### Replaying
 
-Now it's time to replay your original traffic to another environment. Let's start same file web server but on a different port: `python -m SimpleHTTPServer 8001`. 
+Now it's time to replay your original traffic to another environment. Let's start same file web server but on a different port: `gor file-server :8001`. 
 
 Instead of `--output-stdout` we will use `--output-http` and provide URL of second server: `sudo ./gor --input-raw :8000 --output-http="http://localhost:8001"`
 
