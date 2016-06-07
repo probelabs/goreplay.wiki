@@ -13,10 +13,10 @@ By default Gor writes files in chunks. This configurable using `--output-file-ap
 ```bash
 gor ... --output-file %Y%m%d.log
 # append false
-log.20140608_0.log
-log.20140608_1.log
-log.20140609_0.log
-log.20140609_1.log
+20140608_0.log
+20140608_1.log
+20140609_0.log
+20140609_1.log
 ```
 
 This makes parallel file processing easy. But if you want to disable this behaviour, you can disable it by adding `--output-file-append` option:
@@ -24,8 +24,8 @@ This makes parallel file processing easy. But if you want to disable this behavi
 ```bash
 gor ... --output-file %Y%m%d.log --output-file-append
 # append true
-log.20140608.log
-log.20140609.log
+20140608.log
+20140609.log
 ```
 
 If you run gor multiple times, and it finds existing files, it will continue from last known index.
