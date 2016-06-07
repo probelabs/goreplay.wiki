@@ -46,14 +46,14 @@ It will create new file for each hour: requests-2016-06-01-12.log, requests-2016
 
 The time format used as part of the file name. The following characters are replaced with actual values when the file is created:
 
-%Y: year including the century (at least 4 digits)
-%m: month of the year (01..12)
-%d: Day of the month (01..31)
-%H: Hour of the day, 24-hour clock (00..23)
-%M: Minute of the hour (00..59)
-%S: Second of the minute (00..60)
+* `%Y`: year including the century (at least 4 digits)
+* `%m`: month of the year (01..12)
+* `%d`: Day of the month (01..31)
+* `%H`: Hour of the day, 24-hour clock (00..23)
+* `%M`: Minute of the hour (00..59)
+* `%S`: Second of the minute (00..60)
 
-The default format is %Y%m%d%H, which creates one file per hour.
+The default format is `%Y%m%d%H`, which creates one file per hour.
 
 
 ### GZIP compression
