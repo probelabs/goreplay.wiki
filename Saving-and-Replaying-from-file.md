@@ -44,12 +44,24 @@ gor --input-raw :80 --output-file %Y-%m-%d.gz --output-file-size-limit 256m --ou
 For example, you can tell to create new file each hour: `--output-file /mnt/logs/requests-%Y-%m-%d-%H.log`
 It will create new file for each hour: requests-2016-06-01-12.log, requests-2016-06-01-13.log, ...
 
+The time format used as part of the file name. The following characters are replaced with actual values when the file is created:
+
+%Y: year including the century (at least 4 digits)
+%m: month of the year (01..12)
+%d: Day of the month (01..31)
+%H: Hour of the day, 24-hour clock (00..23)
+%M: Minute of the hour (00..59)
+%S: Second of the minute (00..60)
+
+The default format is %Y%m%d%H, which creates one file per hour.
+
+
 ### GZIP compression
 To read or write GZIP compressed files ensure that file extension ends with ".gz": `--output-file log.gz`
 
 ### Replaying from multiple files
 
-`--input-file` accepts file pattern, for example: --input-file logs-2016-05-*: it will replay all the files, sorting them in lexicographical order.
+`--input-file` accepts file pattern, for example: `--input-file logs-2016-05-*`: it will replay all the files, sorting them in lexicographical order.
 
 ### Buffered file output
 Gor has memory buffer when it writes to file, and continuously flush changes to the file. Flushing to file happens if the buffer is filled, forced flush every 60 seconds, or if Gor is closed. You can change it using `--output-file-flush-interval` option. It most cases it should not be touched.
