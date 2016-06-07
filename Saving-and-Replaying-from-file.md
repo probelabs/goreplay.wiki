@@ -2,10 +2,42 @@ You can save requests to file, and replay them later. While replaying it will pr
 
 ```bash
 # write to file
-gor --input-raw :80 --output-file requests.gor
+gor --input-raw :80 --output-file requests.log
 
 # read from file
 gor --input-file requests.gor --output-http "http://staging.com"
+```
+
+By default Gor writes files in chunks. This configurable using `--output-file-append` option: the flushed chunk is appended to existence file or not. The default is **false**. By default, `--output-file` flushes each chunk to a different path.
+
+```bash
+gor ... --output-file %Y%m%d.log
+# append false
+log.20140608_0.log
+log.20140608_1.log
+log.20140609_0.log
+log.20140609_1.log
+```
+
+This makes parallel file processing easy. But if you want to disable this behaviour, you can disable it by adding `--output-file-append` option:
+
+```bash
+gor ... --output-file %Y%m%d.log --output-file-append
+# append true
+log.20140608.log
+log.20140609.log
+```
+
+If you run gor multiple times, and it finds existing files, it will continue from last known index.
+
+### Chunk size
+
+You can set chunk limits using `--output-file-size-limit` and `--output-file-queue-limit` options.
+The length of the chunk queue and the size of each chunk, respectively. The default values are 256 and 32mb, respectively. The suffixes “k” (KB), “m” (MB), and “g” (GB) can be used for `output-file-size-limit`.
+If you want to have only size constraint, you can set `--output-file-queue-limit` to 0, and vice versa.
+
+```bash
+gor --input-raw :80 --output-file %Y-%m-%d.gz --output-file-size-limit 256m --output-file-queue-limit 0
 ```
 
 ### Using date variables in file names
