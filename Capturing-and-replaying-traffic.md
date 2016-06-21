@@ -38,6 +38,12 @@ sudo gor --input-raw :80 --input-raw-engine "raw_socket" --output-http "http://s
 You can read more about [[Replaying HTTP traffic]].
 
 
+### Tracking real IP
+You can use `--input-raw-realip-header` option to specify header name: If not blank, injects header with given name and real IP value to the request payload. Usually, this header should be named: `X-Real-IP`, but you can specify any name.
+
+`gor --input-raw :80 --input-raw-realip-header "X-Real-IP" ...`
+
+
 ***
 
 Also you may want to know about [[Rate limiting]], [[Request rewriting]] and [[Request filtering]]
