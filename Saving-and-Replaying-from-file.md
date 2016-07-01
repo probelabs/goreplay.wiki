@@ -77,6 +77,12 @@ gor --input-file "requests.gor|200%" --output-http "staging.com"
 
 Use `--stats --output-http-stats` to see latency stats.
 
+### File format
+HTTP requests stored as it is, plain text: headers and bodies. Requests separated by `\n🐵🙈🙉\n` line (using such sequence for uniqueness and fun). 
+
+Making it text friendly allows writing simple parsers and use console tools like `grep` to do an analysis. You can even edit them manually, but be sure that your file editor does not change line endings.
+
+
 ### Looping files for replaying indefinitely
 You can loop the same set of files, so when the last one replays all the requests, it will not stop, and will start from first one again. Having the only small amount of requests you can do extensive performance testing.
 Pass `--input-file-loop` to make it work. 
