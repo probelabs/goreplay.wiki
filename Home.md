@@ -13,7 +13,7 @@ Read for more info:
 * [[Request rewriting]]
 * [[Middleware]]
 * [[Aggregator forwarder setup]]
-* [[ElasticSearch export]]
+* [[Exporting to ElasticSearch]]
 * [[FAQ]]
 * [[Troubleshooting]]
 
