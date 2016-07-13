@@ -2,7 +2,7 @@
 
 > **This feature available only in PRO version. See http://gortool.com/#pro for details.**
 
-Gor includes basic support for working with binary formats. To start set `--input-raw-protocol` to 'binary' (by default 'http'). For replaying, you should use `--output-binary`, example:
+Gor includes basic support for working with binary formats like `thrift` or `protocol-buffers`. To start set `--input-raw-protocol` to 'binary' (by default 'http'). For replaying, you should use `--output-binary`, example:
 
 ```
 gor --input-raw :80 --input-raw-protocol binary --output-binary staging:8081
