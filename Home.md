@@ -6,7 +6,7 @@ Read for more info:
 * [[The Basics]]
 * [[Capturing and replaying traffic]]
 * [[Replaying HTTP traffic]]
-* [[Replaying Binary protocols (thrift, protocol buffers, etc.)]]
+* [[[PRO] Replaying Binary protocols]]
 * [[Saving and Replaying from file]]
 * [Performance testing](https://github.com/buger/gor/wiki/Saving-and-Replaying-from-file#performance-testing)
 * [[Rate limiting]]
