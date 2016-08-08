@@ -1,1 +1,1 @@
-[[Getting started]] | [[The Basics]] | [[Capturing-and-replaying-traffic]] | [[FAQ]] | [[Troubleshooting]]
+[Website](https://goreplay.org) | [PRO version](https://goreplay.org/pro.html) | [[Getting started]] | [[FAQ]] | [Join newsletter](https://www.getdrip.com/forms/89690474/submissions/new)
