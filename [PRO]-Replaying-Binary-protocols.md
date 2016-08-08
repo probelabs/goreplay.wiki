@@ -1,5 +1,3 @@
-# Replaying Binary protocols 
-
 > **This feature available only in PRO version. See https://goreplay.org/pro.html for details.**
 
 Gor includes basic support for working with binary formats like `thrift` or `protocol-buffers`. To start set `--input-raw-protocol` to 'binary' (by default 'http'). For replaying, you should use `--output-binary`, example:
