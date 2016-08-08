@@ -1,6 +1,6 @@
 ### What are GoReplay PRO and GoReplay Enterprise?
 
-GoReplay PRO and GoReplay Enterprise are extensions to GoReplay which add more functionality and provide additional support options for customers.
+[GoReplay PRO](https://goreplay.org/pro.html) and GoReplay Enterprise are extensions to GoReplay which add more functionality and provide additional support options for customers.
 
 ### Is there a trial version?
 
