@@ -1,4 +1,4 @@
-> **This feature available only in PRO version. See http://gortool.com/#pro for details.**
+> **This feature available only in PRO version. See https://goreplay.org/pro.html for details.**
 
 By default, GoReplay does not guarantee that when you record keep-alive TCP session, it will be replayed in the same TCP connection as well. This is ok for most of the cases, but it does not give an accurate number of TCP sessions while replaying, also may cause issues if your application state depends on TCP session (do not mess with HTTP session).
 
