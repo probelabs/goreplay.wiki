@@ -7,7 +7,7 @@ Middleware is a program that accepts request and response payload at STDIN and e
 +-------------+----------STDIN---------->+              |
 |  Gor input  |                          |  Middleware  |
 +-------------+----------STDIN---------->+              |
-                   Original response     +------+---+---+
+                   Original response (1) +------+---+---+
                                                 |   ^
 +-------------+    Modified request             v   |
 | Gor output  +<---------STDOUT-----------------+   |
@@ -16,6 +16,8 @@ Middleware is a program that accepts request and response payload at STDIN and e
       |            Replayed response                |
       +------------------STDIN----------------->----+
 ```
+
+(1): Original responses will only be sent to the middleware if the `--input-raw-track-response` option is specified.
 
 Middleware can be written in any language, see `examples/middleware` folder for examples.
 Middleware program should accept the fact that all communication with Gor is asynchronous, there is no guarantee that original request and response messages will come one after each other. Your app should take care of the state if logic depends on original or replayed response, see `examples/middleware/token_modifier.go` as example.
@@ -46,7 +48,7 @@ Host: 127.0.0.1
 
 ```
 
-Example response payload:
+Example response payload (note: you will only receive this if you specify `--input-raw-track-response`)
 
 ```
 2 8e091765ae902fef8a2b7d9dd960e9d52222bd8c 2782013
