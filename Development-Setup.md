@@ -1,5 +1,3 @@
-#Development Setup
-
 ## STEP 1: Install Docker
 For local development we recommend to use Docker.
 
