@@ -26,7 +26,7 @@ To run tests execute next command:
 make test
 ```
 
-You can copy the command that it produces and modify it. For example, if you need to run one test copy the command and add `-run TestName`, e.g.:
+You can copy the command that is produced and modify it. For example, if you need to run one test copy the command and add `-run TestName`, e.g.:
 
 ```
 docker run -v `pwd`:/go/src/github.com/buger/gor/ -p 0.0.0.0:8000:8000 -t -i gor:go go test ./. -run TestEmitterFiltered -timeout 60s -ldflags "-X main.VERSION=DEV-1482398347 -extldflags \"-static\""   -v
