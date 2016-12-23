@@ -17,7 +17,7 @@ make build
 
 ```
 
-## Tests
+## Testing
 To run tests execute next command:
 
 ```
@@ -31,7 +31,7 @@ docker run -v `pwd`:/go/src/github.com/buger/gor/ -p 0.0.0.0:8000:8000 -t -i gor
 ```
 
 
-## Compile
+## Compilation
 To get a binary run 
 
 ```
