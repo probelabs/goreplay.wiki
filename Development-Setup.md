@@ -31,8 +31,8 @@ docker run -v `pwd`:/go/src/github.com/buger/gor/ -p 0.0.0.0:8000:8000 -t -i gor
 ```
 
 
-## Compilation
-To get a binary run 
+## Building
+To get a binary file run 
 
 ```
 make release-bin
