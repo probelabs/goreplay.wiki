@@ -8,6 +8,7 @@ Read for more info:
 * [[Replaying HTTP traffic]]
 * [[[PRO] Replaying Binary protocols]]
 * [[[PRO] Recording and replaying keep alive TCP sessions]]
+* [[[PRO] Using S3 for storing and replaying traffic]]
 * [[Saving and Replaying from file]]
 * [Performance testing](https://github.com/buger/gor/wiki/Saving-and-Replaying-from-file#performance-testing)
 * [[Rate limiting]]
