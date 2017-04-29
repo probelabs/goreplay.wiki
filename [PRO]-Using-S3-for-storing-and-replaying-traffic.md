@@ -16,5 +16,4 @@ GoReplay takes AWS credentials from standard environment variables:
 * `AWS_ACCESS_KEY_ID` – AWS access key.
 * `AWS_SECRET_ACCESS_KEY` – AWS secret key. Access and secret key variables override credentials stored in credential and config files.
 * `AWS_DEFAULT_REGION` – AWS region. This variable overrides the default region of the in-use profile if set.
-
-Additionally added experimental support for S3 compatible storages like [Minio](https://github.com/minio/minio), using `AWS_ENDPOINT_URL` environment variable.
+* `AWS_ENDPOINT_URL`- Custom AWS S3 endpoint, if you use S3 over the proxy, AWS GOV, or for example S3 compatible storages like [Minio](https://github.com/minio/minio)
