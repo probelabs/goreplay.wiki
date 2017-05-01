@@ -17,6 +17,7 @@ Read for more info:
 * [[Middleware]]
 * [[Distributed configuration]]
 * [[Exporting to ElasticSearch]]
+* [[Streaming from and to Apache Kafka]]
 * [[FAQ]]
 * [[Troubleshooting]]
 
