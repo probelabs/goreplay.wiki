@@ -15,11 +15,10 @@ If you are familiar with `tcpdump`, we are going to implement similar functional
 > You may notice that it uses `sudo` and asks for the password: to analyze network, Gor needs permissions which are available only to super users.
 > However, it is possible to configure Gor [being run for non-root users](Running-as-non-root-user).
 
+Make a few requests by opening `http://localhost:8000` in your browser, or just by calling curl in terminal `curl http://localhost:8000`. You should see that `gor` outputs all the HTTP requests right to the terminal window where it is running. Note that by default GoReplay do not track responses, you can enable them using `--output-http-track-response` option.
 
-Make a few requests by opening `http://localhost:8000` in your browser, or just by calling curl in terminal `curl http://localhost:8000`. You should see that `gor` outputs all the HTTP requests and responses right to the terminal window where it is running. 
 
-
-**Gor is not a proxy:** you do not need to put 3-rd party tool to your critical path. Instead Gor just silently analyzes the traffic of your application and does not affect it anyhow.
+**Gor is not a proxy:** you do not need to put 3-rd party tool to your critical path. Instead, Gor just silently analyzes the traffic of your application and does not affect it anyhow.
 
 ### Replaying
 
