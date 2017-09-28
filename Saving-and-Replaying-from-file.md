@@ -61,7 +61,7 @@ To read or write GZIP compressed files ensure that file extension ends with ".gz
 
 ### Replaying from multiple files
 
-`--input-file` accepts file pattern, for example: `--input-file logs-2016-05-*`: it will replay all the files, sorting them in lexicographical order.
+`--input-file` accepts file pattern, for example: `--input-file logs-2016-05-*`. GoReplay is smart enough keep original order of requests. It is achieved by reading all files in parallel, and sorting requests between multiple files by timestamp. It do not read all files in memory, but instead read them in a streaming maneer, on demand.
 
 ### Buffered file output
 Gor has memory buffer when it writes to file, and continuously flush changes to the file. Flushing to file happens if the buffer is filled, forced flush every 1 second, or if Gor is closed. You can change it using `--output-file-flush-interval` option. It most cases it should not be touched.
