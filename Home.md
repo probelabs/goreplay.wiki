@@ -6,9 +6,9 @@ Read for more info:
 * [[The Basics]]
 * [[Capturing and replaying traffic]]
 * [[Replaying HTTP traffic]]
-* [[[PRO] Replaying Binary protocols]]
-* [[[PRO] Recording and replaying keep alive TCP sessions]]
-* [[[PRO] Using S3 for storing and replaying traffic]]
+* [[ [PRO] Replaying Binary protocols ]]
+* [[ [PRO] Recording and replaying keep alive TCP sessions ]]
+* [[ [PRO] Using S3 for storing and replaying traffic ]]
 * [[Saving and Replaying from file]]
 * [[Dealing with missing requests and responses]]
 * [Performance testing](https://github.com/buger/gor/wiki/Saving-and-Replaying-from-file#performance-testing)
