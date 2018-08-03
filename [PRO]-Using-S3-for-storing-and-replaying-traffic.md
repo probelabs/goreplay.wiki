@@ -13,9 +13,10 @@ For writing to S3 you should use `--output-file s3://<bucket>/<path>`, example: 
 Both input and output will behave exactly the same, as it works with ordinary files, like file patterns and automatically creating chunks.
 
 GoReplay takes AWS credentials from standard environment variables:
-* `AWS_ACCESS_KEY_ID` – AWS access key.
-* `AWS_SECRET_ACCESS_KEY` – AWS secret key. Access and secret key variables override credentials stored in credential and config files.
+* `AWS_ACCESS_KEY_ID` or `AWS_ACCESS_KEY` – AWS access key.
+* `AWS_SECRET_ACCESS_KEY` or `AWS_SECRET_KEY` – AWS secret key. Access and secret key variables override credentials stored in credential and config files.
 * `AWS_REGION`  or `AWS_DEFAULT_REGION` – AWS region. This variable overrides the default region of the in-use profile if set.
 * `AWS_ENDPOINT_URL`- custom AWS S3 endpoint, if you use S3 over the proxy, AWS GovCloud, or for example S3 compatible storages like [Minio](https://github.com/minio/minio)
+* `AWS_SESSION_TOKEN` - If you have a temporary session token
 
-As alternative GoReplay can read config from ~/.aws/configuration if you pass `AWS_SDK_LOAD_CONFIG` env variable.
+As alternative GoReplay can read config from `~/.aws/configuration` if you pass `AWS_SDK_LOAD_CONFIG` env variable.
