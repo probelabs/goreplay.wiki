@@ -19,6 +19,7 @@ Read for more info:
 * [[Distributed configuration]]
 * [[Exporting to ElasticSearch]]
 * [[Streaming from and to Apache Kafka]]
+* [[Running on Windows]]
 * [[FAQ]]
 * [[Troubleshooting]]
 
