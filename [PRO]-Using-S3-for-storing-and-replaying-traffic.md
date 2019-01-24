@@ -6,11 +6,13 @@ While it is quite "easy" to upload data to the cloud, it becomes non-trivial if 
 
 **GoReplay PRO** add support for replayed data directly from `Amazon S3` storage and uploading recorded data to S3 as well. 
 
-For reading from S3 you should use `--input-file s3://<bucket>/<path>`, example: `gor --input-file s3://logs/2016-05-* --output-http http://example.com`. 
+For reading from S3 you should use `--input-file s3://<bucket>/<path>`, example: `gor --input-file s3://logs/2016-05 --output-http http://example.com`. 
 
 For writing to S3 you should use `--output-file s3://<bucket>/<path>`, example: `gor --input-raw :80 --output-file s3://logs/%Y-%m-%d.gz`. 
 
-Both input and output will behave exactly the same, as it works with ordinary files, like file patterns and automatically creating chunks.
+Both input and output will behave exactly the same, as it works with ordinary files, like file patterns (with some differences, see below) and automatically creating chunks.
+
+S3 file system by design does not support full file patterns, like supporting asterisk `*`, instead, it supports prefixes. So if you need to match following file pattern `logs/2016-05-*`, in S3 format you specify just prefix: `s3://logs/2016-05-`.
 
 GoReplay takes AWS credentials from standard environment variables:
 * `AWS_ACCESS_KEY_ID` or `AWS_ACCESS_KEY` – AWS access key.
