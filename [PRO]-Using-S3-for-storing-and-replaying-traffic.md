@@ -12,7 +12,7 @@ For writing to S3 you should use `--output-file s3://<bucket>/<path>`, example: 
 
 Both input and output will behave exactly the same, as it works with ordinary files, like file patterns (with some differences, see below) and automatically creating chunks.
 
-S3 file system by design does not support full file patterns, like supporting asterisk `*`, instead, it supports prefixes. So if you need to match following file pattern `logs/2016-05-*`, in S3 format you specify just prefix: `s3://logs/2016-05-`.
+*Note*: S3 file system by design does not support full file patterns, like supporting asterisk `*`, instead, it supports prefixes. So if you need to match following file pattern `logs/2016-05-*`, in S3 format you specify just prefix: `s3://logs/2016-05-`.
 
 GoReplay takes AWS credentials from standard environment variables:
 * `AWS_ACCESS_KEY_ID` or `AWS_ACCESS_KEY` – AWS access key.
