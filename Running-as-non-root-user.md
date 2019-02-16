@@ -2,8 +2,8 @@ You can enable Gor for non-root users in a secure method by using the following 
 
 ``` 
 # Following commands assume that you put `gor` binary to /usr/local/bin
-add gor
-addgroup <username> gor
+addgroup gor
+adduser <username> gor
 chgrp gor /usr/local/bin/gor
 chmod 0750 /usr/local/bin/gor
 setcap "cap_net_raw,cap_net_admin+eip" /usr/local/bin/gor
