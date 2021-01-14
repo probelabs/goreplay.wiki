@@ -37,14 +37,14 @@ gor --input-raw :80 --middleware "/opt/middleware_executable" --output-http "htt
 ```
 
 #### Communication protocol
-All messages should be hex encoded, new line character specifieds the end of the message, eg. new message per line.
+All messages should be hex encoded with a new line `\n` character at the end to specify the end of the message.
 
-Decoded payload consist of 2 parts: header and HTTP payload, separated by new line character.  
+Decoded payload consists of 2 parts: header and HTTP payload, separated by new line character.  
 
 Example request payload:
 
 ```
-1 932079936fa4306fc308d67588178d17d823647c 1439818823587396305
+1 932079936fa4306fc308d67588178d17d823647c 1439818823587396305 2782013
 GET /a HTTP/1.1
 Host: 127.0.0.1
 
@@ -61,12 +61,12 @@ Content-Type: text/plain; charset=utf-8
 
 ```
 
-Header contains request meta information separated by spaces. First value is payload type, possible values: `1` - request, `2` - original response, `3` - replayed response.
-Next goes request id: unique among all requests (sha1 of time and Ack), but remain same for original and replayed response, so you can create associations between request and responses. The third argument is the time when request/response was initiated/received. Forth argument is populated only for responses and means latency.
+Header contains message meta information separated by spaces. First value is payload type, possible values: `1` - request, `2` - original response, `3` - replayed response.
+Next goes request id: unique among all requests, but remain same for original and replayed response, so you can create associations between request and responses. The third argument is the time when request/response was initiated/received. Forth argument is not always present, it means latency(the duration between the start and end of the message).
 
-HTTP payload is unmodified HTTP requests/responses intercepted from network. You can read more about request format [here](http://www.jmarshall.com/easy/http/), [here](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) and [here](http://www.w3.org/Protocols/rfc2616/rfc2616.html). You can operate with payload as you want, add headers, change path, and etc. Basically you just editing a string, just ensure that it is RCF compliant.
+HTTP payload is unmodified HTTP requests/responses intercepted from the network. You can read more about request format [here](http://www.jmarshall.com/easy/http/), [here](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) and [here](http://www.w3.org/Protocols/rfc2616/rfc2616.html). You can operate with payload as you want, add headers, change path, and etc. Basically, you just editing a string, just ensure that it is RCF compliant.
 
-At the end modified (or untouched) request should be emitted back to STDOUT, keeping original header, and hex-encoded. If you want to filter request, just not send it. Emitting responses back is required, even if you did not touch them.
+At the end modified (or untouched) message should be emitted back to STDOUT, keeping the original header, and hex-encoded. If you want to filter request, just not send it. Emitting responses back is required, even if you did not touch them.
 
 #### Advanced example
 Imagine that you have auth system that randomly generate access tokens, which used later for accessing secure content. Since there is no pre-defined token value, naive approach without middleware (or if middleware use only request payloads) will fail, because replayed server have own tokens, not synced with origin. To fix this, our middleware should take in account responses of replayed and origin server, store `originalToken -> replayedToken` aliases and rewrite all requests using this token to use replayed alias. See [examples/middleware/token_modifier.go](https://github.com/buger/gor/tree/master/examples/middleware/token_modifier.go) and [middleware_test.go#TestTokenMiddleware](https://github.com/buger/gor/tree/master/middleware_test.go) as example of described scheme.
