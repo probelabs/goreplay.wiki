@@ -4,7 +4,7 @@ By default, Windows do not have network driver supporting package capture, like 
 
 In some cases it may require passing custom bpf filter and specify loopback IP, or omitting it, like this: `--input-raw-bpf-filter "port 80"` (in addition to specifying the port in `--input-raw` argument).
 
-Starting from version 1.13 windows binaries are officialy included to all releases.
+Starting from version 1.13 windows binaries are officially included to all releases.
 
 If you want to compile by yourself, just run `make release-windows`, and it will properly cross-compile Windows binary. 
 
