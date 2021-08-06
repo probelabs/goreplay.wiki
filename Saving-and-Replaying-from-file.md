@@ -55,13 +55,26 @@ The time format used as part of the file name. The following characters are repl
 
 The default format is `%Y%m%d%H`, which creates one file per hour.
 
+Additionally you can use following symbols
+* `%i`: unique instance ID, which can be useful if you have logs from multiple machines, and you need unique names. 
+* `%t`: payload type - if you need to log requests and responses separately. 
 
 ### GZIP compression
 To read or write GZIP compressed files ensure that file extension ends with ".gz": `--output-file log.gz`
 
 ### Replaying from multiple files
 
-`--input-file` accepts file pattern, for example: `--input-file logs-2016-05-*`. GoReplay is smart enough keep original order of requests. It is achieved by reading all files in parallel, and sorting requests between multiple files by timestamp. It do not read all files in memory, but instead read them in a streaming maneer, on demand.
+`--input-file` accepts file pattern, for example: `--input-file logs-2016-05-*`. GoReplay is smart enough keep original order of requests. It is achieved by reading all files in parallel, and sorting requests between multiple files by timestamp. It do not read all files in memory, but instead read them in a streaming way, on demand.
+
+### Dry run mode
+You can use `--input-file-dry-run` option to previewing how long it will take and how many requests are in given file input.
+It will also tell you useful information such as min and max time between requests, and time to first request.
+
+### Skipping large delays
+Use `--input-raw-max-wait` option (in seconds), which allows skipping long pauses in recorded files.
+
+### Buffered file input
+Input file read file in advance (by default next 100 records), to avoid IO performance issues, and ensuring that request will have right order (especially when you have multiple files). You can control it using `--input-file-read-depth` (default 100). 
 
 ### Buffered file output
 Gor has memory buffer when it writes to file, and continuously flush changes to the file. Flushing to file happens if the buffer is filled, forced flush every 1 second, or if Gor is closed. You can change it using `--output-file-flush-interval` option. It most cases it should not be touched.
