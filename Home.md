@@ -27,6 +27,7 @@ Read for more info:
 
 * [[Commercial Support]]
 * [[Commercial FAQ]]
+* [[GoReplay Appliance License]]
 
 
 Next: [Getting Started](Getting-Started)
