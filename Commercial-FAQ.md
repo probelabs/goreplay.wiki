@@ -26,7 +26,7 @@ You must have an active subscription to run GoReplay PRO.  After a one week grac
 
 This is a common requirement for "on-site installs" or "appliances" sold to large corporations.
 
-The standard license is appropriate for usage inside the single organization as it does not allow distribution.  GoReplay PRO have an Appliance license option which **does** allow you to distribute them. The Appliance license is $9,500/yr for PRO.  It allows you to distribute the PRO binaries as part of your application and each of your customers to run GoReplay PRO. Email [support&#64;gortool.com](mailto:support&#64;gortool.com) to purchase.
+The standard license is appropriate for usage inside the single organization as it does not allow distribution.  GoReplay PRO have an [Appliance License](GoReplay-Appliance-License) option which **does** allow you to distribute them.
 
 ### Can you transfer a license?
 
