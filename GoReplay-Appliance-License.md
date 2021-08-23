@@ -12,7 +12,7 @@ Using GoReplay you do not need to require customers to modify their applications
 
 It also can be helpful in situations when you are dealing with a legacy application and there is no way to modify it, and it is not using API management or similar.
 
-In some configurations, you do not even need to install agent on customer servers to get the data, and [instead you can read network traffic on a separate machine](Capturing traffic outside of the application machine). 
+In some configurations, you do not even need to install agent on customer servers to get the data, and instead you can read network traffic on a separate machine https://github.com/buger/goreplay/wiki/Capturing-traffic-outside-of-the-application-machine. 
 
 
 ## Licensee details
