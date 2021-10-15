@@ -46,3 +46,11 @@ Yes, up to two weeks after purchase.  Let us know the reason and maybe we can he
 ### How do I update my credit card info?
 
 If you purchased GoReplay PRO, log into [Paddle](https://paddle.com) with your email address, click the Billing tab and enter your new card.  I can't provide support for the Paddle website and don't have the ability to edit customer info - if you can't log in or change your credit card, you can always let your current subscription expire and purchase a new subscription.
+
+### What are the Security and Privacy policies
+
+Both GoReplay and GoReplay PRO has an open-source code available at https://github.com/buger/goreplay. 
+GoReplay PRO licensing mechanism never call home, and makes calls outside your network.
+None of GoReplay products collect any user or usage information. 
+
+GoReplay website is using Google Analytics with anonymous mode enabled for tracking basic analytics. 
